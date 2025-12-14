@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weekly Summary</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Your Weekly Summary 🌱</h2>
+
+    <div id="summaryBox"></div>
+
+    <button onclick="clearWeek()">Start New Week</button>
+    <br><br>
+    <a href="index.html">← Back</a>
+  </div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
+<input type="email" id="userEmail" placeholder="Enter your email for weekly summary">
+<button onclick="sendWeeklyEmail()">Send Weekly Email 📧</button>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("YOUR_PUBLIC_KEY");
+  })();
+</script>
+<h3>AI Suggestions 🤖</h3>
+<p id="aiText">Loading suggestions...</p>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#4CAF50">
